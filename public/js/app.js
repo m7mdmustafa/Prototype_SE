@@ -100,7 +100,7 @@ function buildNav() {
     <button class="rail-btn" type="button" data-route="${r.id}" ${current === r.id ? 'aria-current="page"' : ''}>
       ${icon(r.icon)}<span>${esc(r.title)}</span>
     </button>`).join('') + `
-    <p class="rail-note">Local prototype · data stays in a SQLite file on this machine.</p>`;
+    <p class="rail-note">Course demo · one profile, no accounts. Use sample data only.</p>`;
 
   tabs.innerHTML = ROUTES.map((r) => `
     <button class="tab" type="button" data-route="${r.id}" ${current === r.id ? 'aria-current="page"' : ''}>

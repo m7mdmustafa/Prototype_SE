@@ -19,7 +19,7 @@ export function renderOnboarding(root, ctx) {
           </p>
           <ul class="stack-sm" style="list-style:none;padding:0;margin-top:var(--s-5);font-size:var(--step-0)">
             <li class="row">${icon('check')}<span><strong>You choose.</strong> Every suggestion can be edited or ignored.</span></li>
-            <li class="row">${icon('check')}<span><strong>Private by default.</strong> Everything stays in a local database on this computer.</span></li>
+            <li class="row">${icon('check')}<span><strong>Course demo.</strong> One profile, no accounts. A public deployment is shared; use sample data only and do not enter personal or health information.</span></li>
             <li class="row">${icon('check')}<span><strong>No medical claims.</strong> General food ideas only — this is a course prototype.</span></li>
           </ul>
         </div>

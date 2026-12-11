@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: nutriquest-ai-vornix
+    runtime: node
+    plan: free
+    buildCommand: npm test
+    startCommand: npm run seed && npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 24.22.1
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: DB_PATH
+        value: /tmp/nutriquest.db

@@ -5,7 +5,7 @@
   "description": "NutriQuest AI - gamified nutrition prototype (university coursework). Zero-dependency Node.js app with SQLite storage.",
   "type": "module",
   "engines": {
-    "node": ">=22.5.0"
+    "node": ">=22.5.0 <25.0.0"
   },
   "scripts": {
     "start": "node server.js",

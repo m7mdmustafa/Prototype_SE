@@ -10,8 +10,8 @@ export function renderSettings(root, ctx) {
     <div class="page-head">
       <span class="eyebrow">Profile · Member since ${esc(new Date(p.memberSince).toLocaleDateString('en-GB', { month: 'short', year: 'numeric' }))}</span>
       <h1>Your preferences, your rules.</h1>
-      <p class="lede">Changes apply to the next set of suggestions. Nothing here is shared anywhere:
-        the whole app runs from one SQLite file on this computer.</p>
+      <p class="lede">Changes apply to the next set of suggestions. This prototype has one profile and no accounts.
+        In a public deployment, visitors use the same demo data. Do not enter personal or health information.</p>
     </div>
 
     <div class="split">
@@ -95,7 +95,7 @@ export function renderSettings(root, ctx) {
             <li>Not a medical device and not dietary advice.</li>
             <li>Not a trained AI model — the planner scores a 42-meal sample catalog with visible rules.</li>
             <li>Not connected to a nutrition database; values are approximate teaching figures.</li>
-            <li>Not multi-user: one local profile, no accounts, no passwords.</li>
+            <li>One profile, no accounts or passwords. A public deployment shares that profile between visitors.</li>
             <li>Not evaluated with real users yet.</li>
           </ul>
           <a class="btn btn-sm" style="margin-top:var(--s-3)" href="#/quests">See how rewards work ${icon('arrow')}</a>

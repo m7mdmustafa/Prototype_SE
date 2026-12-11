@@ -1,0 +1,17 @@
+NutriQuest AI Prototype — Requirements
+
+Runtime:
+- Node.js 22.5.0 or newer; Render is pinned to Node.js 24.22.1.
+- A modern web browser.
+- No third-party runtime npm packages; npm install is not required locally.
+- The app uses Node's built-in node:sqlite module.
+
+Local run:
+  npm start
+  Open http://127.0.0.1:3000
+
+Presentation demo:
+  npm run seed
+  npm start
+
+The app stores its single demo profile in SQLite. A public deployment is shared by visitors. Use sample data only; do not enter personal or health information. On Render's free plan, data can reset when the service restarts or spins down.
